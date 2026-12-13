@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.tmp
+.pytest_cache/
+prd.md
+laporan.md
+prd-fractional.md
