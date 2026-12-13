@@ -144,13 +144,14 @@ Aturan:
 ```
 cligreedysaa/
 ├── .gitignore
+├── README.md
 ├── main.py            # menu CLI + baca/tulis CSV
 ├── greedy.py          # logika algoritma (tanpa I/O)
+├── report.md          # laporan proyek
 ├── pelanggan.csv      # dibuat otomatis
-├── tests/
-│   ├── test_greedy.py
-│   └── test_csv.py
-└── README.md
+└── tests/
+    ├── test_greedy.py
+    └── test_csv.py
 ```
 
 ## Menjalankan pengujian
