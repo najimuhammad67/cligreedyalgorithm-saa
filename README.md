@@ -143,15 +143,13 @@ Aturan:
 
 ```
 cligreedysaa/
+├── .gitignore
 ├── main.py            # menu CLI + baca/tulis CSV
 ├── greedy.py          # logika algoritma (tanpa I/O)
 ├── pelanggan.csv      # dibuat otomatis
 ├── tests/
 │   ├── test_greedy.py
 │   └── test_csv.py
-├── prd.md             # kebutuhan produk versi penjadwalan
-├── prd-fractional.md  # arsip PRD lama (fractional knapsack)
-├── laporan.md         # laporan proyek
 └── README.md
 ```
 
